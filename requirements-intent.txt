@@ -1,0 +1,4 @@
+huggingface-hub>=0.23
+numpy
+onnxruntime>=1.18
+tokenizers>=0.20

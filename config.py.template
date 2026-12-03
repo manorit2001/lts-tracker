@@ -1,0 +1,52 @@
+# Copy to config.py to override the defaults. Run the tracker with --help for pass numbers.
+# Pass 1 is required. For example, (6, 8, 9, 10, 11) skips classification and both archives.
+SKIP_PASSES = ()
+
+# Optional LLM endpoint and credentials. config.py is ignored by Git; protect it.
+ANTHROPIC_BASE_URL = None
+LLM_API_KEY = None
+LLM_MODEL = None
+
+# Uncomment or replace entries in both maps to enable Pass 6 with a configured LLM.
+# Types describe what changed; components describe the subsystem it affects.
+CLASSIFICATION_TYPES = {
+    # "DT": "Device tree sources, overlays, and bindings",
+    # "Driver": "Device driver implementation",
+    # "Core Code": "Non-driver implementation code",
+    # "Build": "Build scripts and configuration",
+    # "Docs": "Documentation outside device tree bindings",
+    # "Tests": "Tests and test infrastructure",
+}
+CLASSIFICATION_COMPONENTS = {
+    # "Networking": "Network protocols, interfaces, and drivers",
+    # "Storage": "Block devices and filesystems",
+    # "Display": "Display controllers, GPU, and graphics",
+    # "Audio": "Sound drivers and audio processing",
+    # "Memory Management": "Allocation, virtual memory, and paging",
+    # "Power Management": "Power states, suspend, and runtime power",
+}
+
+# Public archive lookups are off by default. Set LORE_BASE to "https://lore.kernel.org" to opt in.
+# Public lookups can send patch IDs, subjects, author emails, and Link message IDs.
+LORE_BASE = None
+LORE_SCOPE = "all"
+INTERNAL_LORE_BASE = None
+INTERNAL_LORE_SCOPE = "all"
+INTERNAL_LORE_PATCH_PREFIX = ""
+INTERNAL_LORE_LINK_BASE = None
+
+# Commit labels ignored during headline matching; add local prefixes as needed.
+HEADLINE_PREFIXES = ("UPSTREAM:", "FROMLIST:", "PENDING:")
+
+# Optional regex template to prefer internal posts tagged for the fork branch.
+# Use {major}/{minor}, for example r"\brelease[a-z]*\s?{major}\.{minor}(?!\d)".
+INTERNAL_LORE_BRANCH_TAG_PATTERN = ""
+
+# Use None to skip reranking or "remote" with explicit consent and an endpoint.
+EMBEDDING_BACKEND = "local"
+SEND_PATCH_CONTENT_TO_EMBEDDING = False
+
+# Embedding credentials may be supplied via the environment.
+EMBEDDING_MODEL_PATH = None
+EMBEDDING_API_URL = None
+EMBEDDING_MODEL = None
