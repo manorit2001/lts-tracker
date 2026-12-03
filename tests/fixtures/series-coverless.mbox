@@ -1,0 +1,11 @@
+From mboxrd@z Thu Jan  1 00:00:00 1970
+Subject: [PATCH v1 1/2] docs: pt_BR: process: translate driver development debugging guide
+Message-ID: <20261117223335.111220-1-igorgphotoarte@gmail.com>
+From: Igor Gomes Photoarte <igorgphotoarte@gmail.com>
+
+From mboxrd@z Thu Jan  1 00:00:00 1970
+Subject: [PATCH v1 2/2] docs: pt_BR: process: debugging: point references to translated driver guide
+Message-ID: <20261117223335.111220-2-igorgphotoarte@gmail.com>
+From: Igor Gomes Photoarte <igorgphotoarte@gmail.com>
+In-Reply-To: <20261117223335.111220-1-igorgphotoarte@gmail.com>
+References: <20261117223335.111220-1-igorgphotoarte@gmail.com>

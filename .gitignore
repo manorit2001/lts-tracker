@@ -1,0 +1,7 @@
+__pycache__/
+*.xlsx
+config.py
+output.csv
+.Intermediate.csv
+.upstream-tracker-cache/
+.venv/

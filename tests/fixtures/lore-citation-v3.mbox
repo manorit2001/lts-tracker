@@ -1,0 +1,37 @@
+From mboxrd@z Thu Jan  1 00:00:00 1970
+From: Example Author <author@example.test>
+Date: Tue, 27 Jan 2026 16:39:39 -0600
+Subject: [PATCH v3 0/4] arm64: boot: dts: board: soc: allow WAKEUP UART wakeup from LPM
+Message-ID: <series-v3-cover@example.test>
+X-Change-Id: 20260127-v6-19-board-wakeup-11c1c3d5b99a
+
+Series cover.
+
+From mboxrd@z Thu Jan  1 00:00:00 1970
+From: Example Author <author@example.test>
+Date: Tue, 27 Jan 2026 16:39:39 -0600
+Subject: [PATCH v3 4/4] arm64: boot: dts: board: soc-reference-board: enable target-module node
+Message-ID: <series-v3-4@example.test>
+References: <series-v3-cover@example.test>
+In-Reply-To: <series-v3-cover@example.test>
+
+Change the status of the wakeup_uart0_interconnect node to enabled. The
+target-module node sets the UART SYSS register to allow wakeup from WAKEUP
+UART in DeepSleep low power mode.
+
+---
+ arch/arm64/boot/dts/board/soc-reference-board.dts | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/arch/arm64/boot/dts/board/soc-reference-board.dts b/arch/arm64/boot/dts/board/soc-reference-board.dts
+index 3ac9a2d0d9cb78d87479c4a8aed5c0b1f1cb3faa..37379b86582c9e412f94c18ce7fa81857034375f 100644
+--- a/arch/arm64/boot/dts/board/soc-reference-board.dts
++++ b/arch/arm64/boot/dts/board/soc-reference-board.dts
+@@ -370,3 +370,7 @@ &wakeup_uart0 {
+         pinctrl-0 = <&wakeup_uart0_pins_default>;
+         pinctrl-names = "default";
+ };
++
++&wakeup_uart0_interconnect {
++	status = "okay";
++};
